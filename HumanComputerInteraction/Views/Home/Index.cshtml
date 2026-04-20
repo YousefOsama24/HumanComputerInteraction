@@ -1,0 +1,82 @@
+﻿@{
+    Layout = "_Layout";
+    int current = ViewBag.Current;
+}
+
+<div class="card">
+
+    @if (current == 1)
+    {
+        <h1>CYBER <span class="highlight">SECURITY</span></h1>
+        <p>
+            Cybersecurity is the discipline concerned with protecting computer systems, networks, and digital data from unauthorized access, cyber attacks, and potential damage.
+        </p>
+
+        <h5>These attacks typically aim to:</h5>
+        <ul>
+            <li>Access confidential or sensitive information</li>
+            <li>Modify, manipulate, or destroy critical data</li>
+            <li>Disrupt or interrupt normal system operations</li>
+        </ul>
+
+        <p>
+            With the rapid growth of digital transformation, cybersecurity has become a fundamental requirement in both individual and organizational environments.
+        </p>
+    }
+
+    @if (current == 2)
+    {
+        <h2>What is Cybersecurity?</h2>
+        <p>
+            According to the National Institute of Standards and Technology (NIST), cybersecurity refers to the protection of information systems from unauthorized access, use, disclosure, disruption, modification, or destruction.
+        </p>
+        <p>
+            It is primarily based on ensuring three essential principles: confidentiality, integrity, and availability, commonly known as the CIA Triad.
+        </p>
+    }
+
+    @if (current == 3)
+    {
+        <h2>Common Cyber Threats</h2>
+        <ul>
+            <li><b>Phishing:</b> A social engineering technique used to trick users into revealing sensitive information</li>
+            <li><b>Malware:</b> Malicious software designed to damage, disrupt, or gain unauthorized access to systems</li>
+            <li><b>Ransomware:</b> A type of malware that encrypts data and demands payment for its release</li>
+            <li><b>Brute Force Attacks:</b> Repeated attempts to guess passwords or encryption keys</li>
+        </ul>
+    }
+
+    @if (current == 4)
+    {
+        <h2>Protection Methods</h2>
+        <ul>
+            <li>Use strong, complex, and unique passwords for each account</li>
+            <li>Enable Multi-Factor Authentication (MFA) for additional security</li>
+            <li>Install and maintain antivirus and firewall protection systems</li>
+            <li>Regularly update software and operating systems to fix vulnerabilities</li>
+        </ul>
+    }
+
+    @if (current == 5)
+    {
+        <h2>Conclusion</h2>
+        <p>
+            Cybersecurity plays a critical role in protecting digital infrastructure in today's interconnected world. Both individuals and organizations must actively participate in maintaining security and reducing risks.
+        </p>
+
+        <h3>References</h3>
+        <ul>
+            <li>National Institute of Standards and Technology (NIST) - Cybersecurity Framework</li>
+            <li>Massachusetts Institute of Technology (MIT) - Cybersecurity Research</li>
+            <li>Stanford University - Cyber Policy Center</li>
+            <li>Harvard University - Cybersecurity Studies</li>
+        </ul>
+    }
+
+</div>
+
+<div class="pagination">
+    <a href="/Home/Index?id=@(current - 1)">Prev</a>
+    <span>@current / 5</span>
+    <a href="/Home/Index?id=@(current + 1)">Next</a>
+</div>

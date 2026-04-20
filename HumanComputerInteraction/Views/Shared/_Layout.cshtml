@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Cyber Security</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+            body {
+                margin: 0;
+                font-family: 'Segoe UI', sans-serif;
+                background: linear-gradient(135deg, #0a0a0f, #1a0033);
+                color: white;
+            }
+
+            .container {
+                padding: 40px;
+                display: flex;
+                justify-content: center;
+            }
+
+            .card {
+                width: 900px;
+                background: rgba(20, 20, 40, 0.7);
+                border-radius: 25px;
+                padding: 40px;
+                text-align: center;
+                box-shadow: 0 0 40px rgba(0, 212, 255, 0.2);
+            }
+
+            h1 {
+                font-size: 60px;
+            }
+
+            .highlight {
+                background: linear-gradient(90deg, #00d4ff, #7a00ff);
+                -webkit-background-clip: text;
+                color: transparent;
+            }
+
+            .btn {
+                margin: 10px;
+                padding: 10px 20px;
+                border-radius: 25px;
+                border: none;
+                background: rgba(255,255,255,0.1);
+                color: white;
+                cursor: pointer;
+                transition: 0.3s;
+            }
+
+            .btn:hover {
+                transform: scale(1.1);
+                box-shadow: 0 0 15px #00d4ff;
+            }
+
+            ul {
+                text-align: left;
+                margin-top: 20px;
+            }
+            id="layout-style"
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #0a0a0f, #1a0033);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card {
+    margin-top: 100px;
+    width: 750px;
+    padding: 40px;
+    border-radius: 25px;
+    background: rgba(20,20,40,0.7);
+    text-align: center;
+    position: relative;
+}
+
+/* Glow */
+.card::before {
+    content: "";
+    position: absolute;
+    width: 800px;
+    height: 450px;
+    background: radial-gradient(circle, rgba(0,212,255,0.25), transparent);
+    filter: blur(60px);
+    z-index: -1;
+}
+
+.highlight {
+    background: linear-gradient(90deg, #00d4ff, #7a00ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.pagination {
+    margin-top: 20px;
+}
+
+.pagination a {
+    margin: 0 20px;
+    color: #00d4ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+    <div class="container">
+        @RenderBody()
+    </div>
+</body>
+</html>
